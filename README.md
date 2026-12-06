@@ -8,6 +8,7 @@
 | 模型名称 | 尺寸 | 简介 | 魔搭地址 | HuggingFace |
 |---------|------|------|---------|-------------|
 | 0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF) |
+| 0xSero/Qwen4-35B-A3B-EXL3-MCG3 | - |  | - | [HF](https://huggingface.co/0xSero/Qwen4-35B-A3B-EXL3-MCG3) |
 | AGofficial/Qwen4-9b-Preview | - |  | - | [HF](https://huggingface.co/AGofficial/Qwen4-9b-Preview) |
 | AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF) |
 | AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
@@ -27,27 +28,25 @@
 | IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-GGUF | - |  | - | [HF](https://huggingface.co/IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-GGUF) |
 | IsValorum/Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-GGUF | - |  | - | [HF](https://huggingface.co/IsValorum/Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-GGUF) |
 | JonathanColetti/Qwen3.8-27B-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/JonathanColetti/Qwen3.8-27B-Uncensored-GGUF) |
+| LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA | - |  | - | [HF](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA) |
 | Lord-H4D3ZS/qwen4-neon-abliterated | - |  | - | [HF](https://huggingface.co/Lord-H4D3ZS/qwen4-neon-abliterated) |
-| Momoking/Qwen3-VL-32B-Heretic-MiniMax-H3-NVFP4 | - |  | - | [HF](https://huggingface.co/Momoking/Qwen3-VL-32B-Heretic-MiniMax-H3-NVFP4) |
+| Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB | - |  | - | [HF](https://huggingface.co/Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB) |
+| MubitLabs/Mubit-Qwen4-35B-A3B-NGram-Memory-512 | - |  | - | [HF](https://huggingface.co/MubitLabs/Mubit-Qwen4-35B-A3B-NGram-Memory-512) |
 | OBLITERATUS/Qwen3.8-27B-OBLITERATED | - |  | - | [HF](https://huggingface.co/OBLITERATUS/Qwen3.8-27B-OBLITERATED) |
 | OBLITERATUS/Qwen4-35B-A3B-OBLITERATED | - |  | - | [HF](https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED) |
 | OpenUncensored/Qwen4-35B-A3B-Uncensored | - |  | - | [HF](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored) |
 | OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF) |
+| OpenUncensored/Qwen4-35B-A3B-Uncensored-LoRA | - |  | - | [HF](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-LoRA) |
+| OsaurusAI/Qwen4-35B-A3B-JANGHT3.0 | - |  | - | [HF](https://huggingface.co/OsaurusAI/Qwen4-35B-A3B-JANGHT3.0) |
 | Qwen/Qwen-Image-2.1 | - |  | - | [HF](https://huggingface.co/Qwen/Qwen-Image-2.1) |
-| Qwen/Qwen-Image-2.1-Turbo | - |  | - | [HF](https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo) |
 | Qwen/Qwen2.5-1.5B-Instruct-GGUF | - |  | - | [HF](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) |
 | Qwen/Qwen3-Coder-Next | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-Coder-Next) |
-| Qwen/Qwen3-Embedding-0.6B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) |
-| Qwen/Qwen3-TTS-12Hz-1.7B-Base | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base) |
 | Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) |
-| Qwen/Qwen3.5-0.8B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.5-0.8B) |
 | Qwen/Qwen3.5-4B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.5-4B) |
 | Qwen/Qwen3.5-9B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.5-9B) |
 | Qwen/Qwen3.6-35B-A3B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) |
 | Qwen/Qwen3.8-27B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.8-27B) |
-| Qwen/Qwen3.8-27B-FP8 | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.8-27B-FP8) |
 | Qwen/Qwen3.8-Flash-Next | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) |
-| Qwen/Qwen3.8-Flash-Next-FP8 | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8) |
 | Qwen/Qwen4-35B-A3B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 | Qwen/Qwen4-35B-A3B-FP8 | - |  | - | [HF](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) |
 | RadixArk/Qwen4-35B-A3B-Dflash2 | - |  | - | [HF](https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2) |
@@ -55,6 +54,7 @@
 | SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF | - |  | - | [HF](https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF) |
 | SC117/Qwen4-35B-A3B-abliterated-Strata | - |  | - | [HF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata) |
 | SC117/Qwen4-35B-A3B-abliterated-UD-GGUF | - |  | - | [HF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) |
+| Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt | - |  | - | [HF](https://huggingface.co/Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt) |
 | StillDeadcode/qwen4-35b-a3b-iq8r-rtn | - |  | - | [HF](https://huggingface.co/StillDeadcode/qwen4-35b-a3b-iq8r-rtn) |
 | abenzerps/Qwen-Image-2.1-Turbo-Quantized | - |  | - | [HF](https://huggingface.co/abenzerps/Qwen-Image-2.1-Turbo-Quantized) |
 <!-- MODEL_TABLE_END -->
