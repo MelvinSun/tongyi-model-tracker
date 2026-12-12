@@ -8,12 +8,14 @@
 | 模型名称 | 尺寸 | 简介 | 魔搭地址 | HuggingFace |
 |---------|------|------|---------|-------------|
 | 0xBakeer/Loop4-HC-v3.0-Qwen4-35B-A3B | - |  | - | [HF](https://huggingface.co/0xBakeer/Loop4-HC-v3.0-Qwen4-35B-A3B) |
+| 0xHgageface/Qwen4-35B-A3B-Russian-Fix-LoRA | - |  | - | [HF](https://huggingface.co/0xHgageface/Qwen4-35B-A3B-Russian-Fix-LoRA) |
 | AGofficial/Qwen4-9b-Preview | - |  | - | [HF](https://huggingface.co/AGofficial/Qwen4-9b-Preview) |
 | Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF | - |  | - | [HF](https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF) |
 | AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF) |
 | AtomicChat/Qwen4-35B-A3B-GGUF | - |  | - | [HF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF) |
 | AtomicChat/Qwen4-35B-A3B-Pi-LoRA | - |  | - | [HF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Pi-LoRA) |
 | AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
+| Da7em/Golden-Qwen4-35B-A3B-8GB-GGUF | - |  | - | [HF](https://huggingface.co/Da7em/Golden-Qwen4-35B-A3B-8GB-GGUF) |
 | DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF | - |  | - | [HF](https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF) |
 | DavidAU/Qwen4-35B-A3B-Heavy-Deckard-Turbo-Brilliance-2.0-200x-GGUF | - |  | - | [HF](https://huggingface.co/DavidAU/Qwen4-35B-A3B-Heavy-Deckard-Turbo-Brilliance-2.0-200x-GGUF) |
 | DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF | - |  | - | [HF](https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF) |
@@ -21,20 +23,19 @@
 | Gryphe/Qwen4-35B-A3B-StyleTune | - |  | - | [HF](https://huggingface.co/Gryphe/Qwen4-35B-A3B-StyleTune) |
 | HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive | - |  | - | [HF](https://huggingface.co/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive) |
 | HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive | - |  | - | [HF](https://huggingface.co/HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive) |
-| Hikari07jp/Qwen4-35B-A3B-Cyber-efficient-Thinking | - |  | - | [HF](https://huggingface.co/Hikari07jp/Qwen4-35B-A3B-Cyber-efficient-Thinking) |
 | ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF | - |  | - | [HF](https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF) |
 | ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF | - |  | - | [HF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
-| Kujira/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF | - |  | - | [HF](https://huggingface.co/Kujira/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF) |
+| Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF | - |  | - | [HF](https://huggingface.co/Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF) |
 | LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA | - |  | - | [HF](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA) |
 | Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB | - |  | - | [HF](https://huggingface.co/Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB) |
 | MubitLabs/Mubit-Qwen4-35B-A3B-NGram-Memory-512 | - |  | - | [HF](https://huggingface.co/MubitLabs/Mubit-Qwen4-35B-A3B-NGram-Memory-512) |
 | OBLITERATUS/Qwen4-35B-A3B-OBLITERATED | - |  | - | [HF](https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED) |
-| OBLITERATUS/Qwen4-35B-A3B-OBLITERATED-GGUF | - |  | - | [HF](https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED-GGUF) |
-| OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF | - |  | - | [HF](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF) |
+| OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF | - |  | - | [HF](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF) |
 | OpenUncensored/Qwen4-35B-A3B-Uncensored | - |  | - | [HF](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored) |
 | OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF) |
-| OsaurusAI/Qwen4-35B-A3B-JANGHT3.0 | - |  | - | [HF](https://huggingface.co/OsaurusAI/Qwen4-35B-A3B-JANGHT3.0) |
+| QUASAR-QAT/Qwen4-35B-A3B-GGUF | - |  | - | [HF](https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF) |
 | Qwen/Qwen-Image-2.1 | - |  | - | [HF](https://huggingface.co/Qwen/Qwen-Image-2.1) |
+| Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) |
 | Qwen/Qwen3.5-0.8B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.5-0.8B) |
 | Qwen/Qwen3.5-4B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.5-4B) |
 | Qwen/Qwen3.5-9B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.5-9B) |
@@ -49,14 +50,13 @@
 | SC117/Qwen4-35B-A3B-abliterated-Strata | - |  | - | [HF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata) |
 | SC117/Qwen4-35B-A3B-abliterated-UD-GGUF | - |  | - | [HF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) |
 | Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt | - |  | - | [HF](https://huggingface.co/Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt) |
-| StillDeadcode/qwen4-35b-a3b-iq8r-rtn | - |  | - | [HF](https://huggingface.co/StillDeadcode/qwen4-35b-a3b-iq8r-rtn) |
 | StillDeadcode/qwen4-35b-a3b-iqr-v4 | - |  | - | [HF](https://huggingface.co/StillDeadcode/qwen4-35b-a3b-iqr-v4) |
 | abenzerps/Qwen-Image-2.1-Turbo-Quantized | - |  | - | [HF](https://huggingface.co/abenzerps/Qwen-Image-2.1-Turbo-Quantized) |
 | agentionai/Qwen4-35B-A3B-AP-GGUF | - |  | - | [HF](https://huggingface.co/agentionai/Qwen4-35B-A3B-AP-GGUF) |
 | aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF | - |  | - | [HF](https://huggingface.co/aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF) |
 | alesha-pro/Looped-Qwen3.8-Flash-Next | - |  | - | [HF](https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next) |
 | alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF) |
-| bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF) |
+| bartowski/Qwen4-35B-A3B-GGUF | - |  | - | [HF](https://huggingface.co/bartowski/Qwen4-35B-A3B-GGUF) |
 <!-- MODEL_TABLE_END -->
 
 *数据每日自动更新，最后更新：2026-02-18 09:30*
