@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T11:03:49.571399",
+  "updated_at": "2026-12-14T11:52:00.903139",
   "total": 100,
   "models": [
     {
@@ -9,16 +9,7 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570695"
-    },
-    {
-      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570704"
+      "updated_at": "2026-12-14T11:52:00.901374"
     },
     {
       "name": "unsloth/Qwen4-35B-A3B-GGUF",
@@ -27,7 +18,16 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570707"
+      "updated_at": "2026-12-14T11:52:00.901391"
+    },
+    {
+      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901398"
     },
     {
       "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
@@ -36,7 +36,7 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570710"
+      "updated_at": "2026-12-14T11:52:00.901403"
     },
     {
       "name": "ukisai/Swift-Qwen4-35B-A3B",
@@ -45,25 +45,7 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570712"
-    },
-    {
-      "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570715"
-    },
-    {
-      "name": "strata-engine/Qwen4-35B-A3B-Strata",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570718"
+      "updated_at": "2026-12-14T11:52:00.901409"
     },
     {
       "name": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
@@ -72,7 +54,16 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570721"
+      "updated_at": "2026-12-14T11:52:00.901416"
+    },
+    {
+      "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901423"
     },
     {
       "name": "jesdga/Qwen4-35B-A3B-Basalt",
@@ -81,7 +72,16 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570722"
+      "updated_at": "2026-12-14T11:52:00.901427"
+    },
+    {
+      "name": "strata-engine/Qwen4-35B-A3B-Strata",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901432"
     },
     {
       "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
@@ -90,34 +90,7 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570725"
-    },
-    {
-      "name": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570728"
-    },
-    {
-      "name": "Qwen/Qwen4-35B-A3B-FP8",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570730"
-    },
-    {
-      "name": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570739"
+      "updated_at": "2026-12-14T11:52:00.901440"
     },
     {
       "name": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
@@ -126,7 +99,16 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570741"
+      "updated_at": "2026-12-14T11:52:00.901446"
+    },
+    {
+      "name": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901455"
     },
     {
       "name": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
@@ -135,7 +117,7 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570744"
+      "updated_at": "2026-12-14T11:52:00.901465"
     },
     {
       "name": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
@@ -144,34 +126,7 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570747"
-    },
-    {
-      "name": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570750"
-    },
-    {
-      "name": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570752"
-    },
-    {
-      "name": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570754"
+      "updated_at": "2026-12-14T11:52:00.901472"
     },
     {
       "name": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -180,583 +135,25 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570757"
+      "updated_at": "2026-12-14T11:52:00.901480"
     },
     {
-      "name": "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+      "name": "Qwen/Qwen4-35B-A3B-FP8",
       "size": "-",
       "description": "",
       "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+      "huggingface_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570761"
+      "updated_at": "2026-12-14T11:52:00.901484"
     },
     {
-      "name": "SC117/Qwen4-35B-A3B-abliterated-Strata",
+      "name": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
       "size": "-",
       "description": "",
       "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata",
+      "huggingface_url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570764"
-    },
-    {
-      "name": "alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570766"
-    },
-    {
-      "name": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570768"
-    },
-    {
-      "name": "oracomputing/Qwen4-35B-A3B-Ora-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/oracomputing/Qwen4-35B-A3B-Ora-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570770"
-    },
-    {
-      "name": "sliderforthewin/Looped-Qwen4-35B-A3B",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570776"
-    },
-    {
-      "name": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570780"
-    },
-    {
-      "name": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570782"
-    },
-    {
-      "name": "davidondrej/Qwen4-35B-A3B-Cloudroom-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/davidondrej/Qwen4-35B-A3B-Cloudroom-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570785"
-    },
-    {
-      "name": "nokeepai/Qwen4-35B-A3B-Unbound",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570788"
-    },
-    {
-      "name": "RadixArk/Qwen4-35B-A3B-Dflash2",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570790"
-    },
-    {
-      "name": "mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570792"
-    },
-    {
-      "name": "ukisai/Swift-Qwen4-35B-A3B-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570795"
-    },
-    {
-      "name": "Qwen/Qwen3.8-27B",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570797"
-    },
-    {
-      "name": "Qwen/Qwen3.8-Flash-Next",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570799"
-    },
-    {
-      "name": "nokeepai/Qwen4-35B-A3B-Unbound-Basalt",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Basalt",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570801"
-    },
-    {
-      "name": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570803"
-    },
-    {
-      "name": "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570808"
-    },
-    {
-      "name": "orcarouter/Qwen4-35B-A3B-abliterated",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570811"
-    },
-    {
-      "name": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570814"
-    },
-    {
-      "name": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570817"
-    },
-    {
-      "name": "AtomicChat/Qwen4-35B-A3B-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570819"
-    },
-    {
-      "name": "Gryphe/Qwen4-35B-A3B-StyleTune",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/Gryphe/Qwen4-35B-A3B-StyleTune",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570821"
-    },
-    {
-      "name": "FunAudioLLM/Qwen-Audio-3.1-Jev",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570824"
-    },
-    {
-      "name": "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570826"
-    },
-    {
-      "name": "SC117/Qwen4-35B-A3B-abliterated-Basalt",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Basalt",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570829"
-    },
-    {
-      "name": "AtomicChat/Qwen4-35B-A3B-Pi-LoRA",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Pi-LoRA",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570831"
-    },
-    {
-      "name": "RadixArk/Qwen4-35B-A3B-NVFP4",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/RadixArk/Qwen4-35B-A3B-NVFP4",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570833"
-    },
-    {
-      "name": "ukisai/Swift-Qwen4-35B-A3B-Basalt",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570836"
-    },
-    {
-      "name": "rapid-mlx/Adaptive-Looped-Qwen4-35B-A3B",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/rapid-mlx/Adaptive-Looped-Qwen4-35B-A3B",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570838"
-    },
-    {
-      "name": "aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570840"
-    },
-    {
-      "name": "abenzerps/Qwen-Image-2.1-Turbo-Quantized",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/abenzerps/Qwen-Image-2.1-Turbo-Quantized",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570843"
-    },
-    {
-      "name": "orcarouter/Qwen4-35B-A3B-abliterated-MLX",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-MLX",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570847"
-    },
-    {
-      "name": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570849"
-    },
-    {
-      "name": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570852"
-    },
-    {
-      "name": "unsloth/Qwen4-35B-A3B-MLX-4bit",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-MLX-4bit",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570854"
-    },
-    {
-      "name": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570856"
-    },
-    {
-      "name": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570861"
-    },
-    {
-      "name": "StillDeadcode/qwen4-35b-a3b-iqr-v4",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/StillDeadcode/qwen4-35b-a3b-iqr-v4",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570863"
-    },
-    {
-      "name": "QUASAR-QAT/Qwen4-35B-A3B-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570867"
-    },
-    {
-      "name": "unsloth/Qwen3.8-27B-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570869"
-    },
-    {
-      "name": "Qwen/Qwen3.5-9B",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/Qwen/Qwen3.5-9B",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570871"
-    },
-    {
-      "name": "Qwen/Qwen-Image-2.1",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/Qwen/Qwen-Image-2.1",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570873"
-    },
-    {
-      "name": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570877"
-    },
-    {
-      "name": "Qwen/Qwen3.5-4B",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570880"
-    },
-    {
-      "name": "ggml-org/Qwen4-35B-A3B-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570884"
-    },
-    {
-      "name": "orcarouter/Qwen3.8-27B-Uncensored-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/orcarouter/Qwen3.8-27B-Uncensored-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570887"
-    },
-    {
-      "name": "jesdga/Qwen3.8-Flash-Next-Basalt",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/jesdga/Qwen3.8-Flash-Next-Basalt",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570888"
-    },
-    {
-      "name": "Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570891"
-    },
-    {
-      "name": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570893"
-    },
-    {
-      "name": "incoai/Qwen4-35B-A3B-DFlash2",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/incoai/Qwen4-35B-A3B-DFlash2",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570896"
-    },
-    {
-      "name": "yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570898"
-    },
-    {
-      "name": "harness-hub/Qwen4-35B-A3B-pi-adapted",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/harness-hub/Qwen4-35B-A3B-pi-adapted",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570900"
-    },
-    {
-      "name": "Da7em/Golden-Qwen4-35B-A3B-8GB-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/Da7em/Golden-Qwen4-35B-A3B-8GB-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570904"
-    },
-    {
-      "name": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570906"
-    },
-    {
-      "name": "DavidAU/Qwen4-35B-A3B-Heavy-Deckard-Turbo-Brilliance-2.0-200x-GGUF",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Heavy-Deckard-Turbo-Brilliance-2.0-200x-GGUF",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570911"
-    },
-    {
-      "name": "HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570914"
-    },
-    {
-      "name": "HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570918"
-    },
-    {
-      "name": "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570924"
-    },
-    {
-      "name": "ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570926"
-    },
-    {
-      "name": "0xHgageface/Qwen4-35B-A3B-Russian-Fix-LoRA",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/0xHgageface/Qwen4-35B-A3B-Russian-Fix-LoRA",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570929"
-    },
-    {
-      "name": "nokeepai/Qwen4-35B-A3B-Unbound-Strata",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Strata",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570931"
-    },
-    {
-      "name": "alesha-pro/Looped-Qwen3.8-Flash-Next",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570933"
-    },
-    {
-      "name": "turboderp/Qwen4-35B-A3B-exl3",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/turboderp/Qwen4-35B-A3B-exl3",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570935"
+      "updated_at": "2026-12-14T11:52:00.901489"
     },
     {
       "name": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
@@ -765,52 +162,430 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570937"
+      "updated_at": "2026-12-14T11:52:00.901495"
     },
     {
-      "name": "bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF",
+      "name": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "size": "-",
       "description": "",
       "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF",
+      "huggingface_url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570940"
+      "updated_at": "2026-12-14T11:52:00.901501"
     },
     {
-      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO",
+      "name": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
       "size": "-",
       "description": "",
       "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO",
+      "huggingface_url": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570942"
+      "updated_at": "2026-12-14T11:52:00.901519"
     },
     {
-      "name": "unsloth/Qwen3.5-9B-GGUF",
+      "name": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
       "size": "-",
       "description": "",
       "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF",
+      "huggingface_url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570944"
+      "updated_at": "2026-12-14T11:52:00.901524"
     },
     {
-      "name": "unsloth/Qwen3.8-Flash-Next-GGUF",
+      "name": "nokeepai/Qwen4-35B-A3B-Unbound",
       "size": "-",
       "description": "",
       "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF",
+      "huggingface_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570957"
+      "updated_at": "2026-12-14T11:52:00.901530"
     },
     {
-      "name": "peonist-ai/halogen-qwen4-35b-a3b-ht4",
+      "name": "oracomputing/Qwen4-35B-A3B-Ora-GGUF",
       "size": "-",
       "description": "",
       "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/peonist-ai/halogen-qwen4-35b-a3b-ht4",
+      "huggingface_url": "https://huggingface.co/oracomputing/Qwen4-35B-A3B-Ora-GGUF",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570959"
+      "updated_at": "2026-12-14T11:52:00.901537"
+    },
+    {
+      "name": "ukisai/Swift-Qwen4-35B-A3B-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901543"
+    },
+    {
+      "name": "nokeepai/Qwen4-35B-A3B-Unbound-Basalt",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Basalt",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901551"
+    },
+    {
+      "name": "davidondrej/Qwen4-35B-A3B-Cloudroom-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/davidondrej/Qwen4-35B-A3B-Cloudroom-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901558"
+    },
+    {
+      "name": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901563"
+    },
+    {
+      "name": "SC117/Qwen4-35B-A3B-abliterated-Strata",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901569"
+    },
+    {
+      "name": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901575"
+    },
+    {
+      "name": "Qwen/Qwen3.8-27B",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901579"
+    },
+    {
+      "name": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901584"
+    },
+    {
+      "name": "Qwen/Qwen3.8-Flash-Next",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901588"
+    },
+    {
+      "name": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901594"
+    },
+    {
+      "name": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901600"
+    },
+    {
+      "name": "alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901606"
+    },
+    {
+      "name": "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901613"
+    },
+    {
+      "name": "mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901618"
+    },
+    {
+      "name": "RadixArk/Qwen4-35B-A3B-Dflash2",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901623"
+    },
+    {
+      "name": "ukisai/Swift-Qwen4-35B-A3B-Basalt",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901630"
+    },
+    {
+      "name": "SC117/Qwen4-35B-A3B-abliterated-Basalt",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Basalt",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901636"
+    },
+    {
+      "name": "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901648"
+    },
+    {
+      "name": "sliderforthewin/Looped-Qwen4-35B-A3B",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901653"
+    },
+    {
+      "name": "orcarouter/Qwen4-35B-A3B-abliterated",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901660"
+    },
+    {
+      "name": "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901665"
+    },
+    {
+      "name": "AtomicChat/Qwen4-35B-A3B-Pi-LoRA",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Pi-LoRA",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901669"
+    },
+    {
+      "name": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901675"
+    },
+    {
+      "name": "FunAudioLLM/Qwen-Audio-3.1-Jev",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901680"
+    },
+    {
+      "name": "QUASAR-QAT/Qwen4-35B-A3B-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901688"
+    },
+    {
+      "name": "rapid-mlx/Adaptive-Looped-Qwen4-35B-A3B",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/rapid-mlx/Adaptive-Looped-Qwen4-35B-A3B",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901693"
+    },
+    {
+      "name": "aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901699"
+    },
+    {
+      "name": "RadixArk/Qwen4-35B-A3B-NVFP4",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/RadixArk/Qwen4-35B-A3B-NVFP4",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901705"
+    },
+    {
+      "name": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901718"
+    },
+    {
+      "name": "unsloth/Qwen4-35B-A3B-MLX-4bit",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-MLX-4bit",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901723"
+    },
+    {
+      "name": "Qwen/Qwen3.5-9B",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901728"
+    },
+    {
+      "name": "abenzerps/Qwen-Image-2.1-Turbo-Quantized",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/abenzerps/Qwen-Image-2.1-Turbo-Quantized",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901733"
+    },
+    {
+      "name": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901738"
+    },
+    {
+      "name": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901745"
+    },
+    {
+      "name": "Gryphe/Qwen4-35B-A3B-StyleTune",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/Gryphe/Qwen4-35B-A3B-StyleTune",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901750"
+    },
+    {
+      "name": "orcarouter/Qwen4-35B-A3B-abliterated-MLX",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-MLX",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901756"
+    },
+    {
+      "name": "Qwen/Qwen-Image-2.1",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/Qwen/Qwen-Image-2.1",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901761"
+    },
+    {
+      "name": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901767"
+    },
+    {
+      "name": "incoai/Qwen4-35B-A3B-DFlash2",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/incoai/Qwen4-35B-A3B-DFlash2",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901773"
+    },
+    {
+      "name": "unsloth/Qwen3.8-27B-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901777"
+    },
+    {
+      "name": "harness-hub/Qwen4-35B-A3B-pi-adapted",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/harness-hub/Qwen4-35B-A3B-pi-adapted",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901787"
+    },
+    {
+      "name": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901797"
     },
     {
       "name": "blearyhope/Qwen4-35B-A3B-Genjutsu",
@@ -819,7 +594,178 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/blearyhope/Qwen4-35B-A3B-Genjutsu",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570962"
+      "updated_at": "2026-12-14T11:52:00.901802"
+    },
+    {
+      "name": "Qwen/Qwen3.5-4B",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901807"
+    },
+    {
+      "name": "ggml-org/Qwen4-35B-A3B-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901811"
+    },
+    {
+      "name": "Da7em/Golden-Qwen4-35B-A3B-8GB-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/Da7em/Golden-Qwen4-35B-A3B-8GB-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901819"
+    },
+    {
+      "name": "yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901824"
+    },
+    {
+      "name": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901830"
+    },
+    {
+      "name": "jesdga/Qwen3.8-Flash-Next-Basalt",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/jesdga/Qwen3.8-Flash-Next-Basalt",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901834"
+    },
+    {
+      "name": "DavidAU/Qwen4-35B-A3B-Heavy-Deckard-Turbo-Brilliance-2.0-200x-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Heavy-Deckard-Turbo-Brilliance-2.0-200x-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901846"
+    },
+    {
+      "name": "nokeepai/Qwen4-35B-A3B-Unbound-Strata",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Strata",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901852"
+    },
+    {
+      "name": "HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901857"
+    },
+    {
+      "name": "unsloth/Qwen3.8-Flash-Next-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901861"
+    },
+    {
+      "name": "nvidia/Qwen3.8-27B-SoloSpec",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901866"
+    },
+    {
+      "name": "StillDeadcode/qwen4-35b-a3b-iqr-v4",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/StillDeadcode/qwen4-35b-a3b-iqr-v4",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901875"
+    },
+    {
+      "name": "orcarouter/Qwen3.8-27B-Uncensored-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/orcarouter/Qwen3.8-27B-Uncensored-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901881"
+    },
+    {
+      "name": "AtomicChat/Qwen4-35B-A3B-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901886"
+    },
+    {
+      "name": "turboderp/Qwen4-35B-A3B-exl3",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/turboderp/Qwen4-35B-A3B-exl3",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901890"
+    },
+    {
+      "name": "ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901895"
+    },
+    {
+      "name": "0xHgageface/Qwen4-35B-A3B-Russian-Fix-LoRA",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/0xHgageface/Qwen4-35B-A3B-Russian-Fix-LoRA",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901900"
+    },
+    {
+      "name": "HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901906"
+    },
+    {
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901911"
     },
     {
       "name": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
@@ -828,25 +774,34 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570965"
+      "updated_at": "2026-12-14T11:52:00.901915"
     },
     {
-      "name": "Qwen/Qwen3.5-0.8B",
+      "name": "bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF",
       "size": "-",
       "description": "",
       "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B",
+      "huggingface_url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570969"
+      "updated_at": "2026-12-14T11:52:00.901922"
     },
     {
-      "name": "AGofficial/Qwen4-9b-Preview",
+      "name": "Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
       "size": "-",
       "description": "",
       "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/AGofficial/Qwen4-9b-Preview",
+      "huggingface_url": "https://huggingface.co/Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570972"
+      "updated_at": "2026-12-14T11:52:00.901926"
+    },
+    {
+      "name": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901932"
     },
     {
       "name": "mlx-community/Qwen4-35B-A3B-oQ8e-mtp",
@@ -855,16 +810,7 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ8e-mtp",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570974"
-    },
-    {
-      "name": "jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA",
-      "size": "-",
-      "description": "",
-      "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA",
-      "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570977"
+      "updated_at": "2026-12-14T11:52:00.901936"
     },
     {
       "name": "harness-hub/Qwen4-35B-A3B-pi-adapted-xhigh-preview",
@@ -873,7 +819,16 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/harness-hub/Qwen4-35B-A3B-pi-adapted-xhigh-preview",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570979"
+      "updated_at": "2026-12-14T11:52:00.901941"
+    },
+    {
+      "name": "QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901951"
     },
     {
       "name": "AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
@@ -882,7 +837,7 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570981"
+      "updated_at": "2026-12-14T11:52:00.901957"
     },
     {
       "name": "Qwen/Qwen3-4B-Instruct-2507",
@@ -891,16 +846,61 @@
       "modelscope_url": "",
       "huggingface_url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570984"
+      "updated_at": "2026-12-14T11:52:00.901962"
     },
     {
-      "name": "mlx-community/Qwen4-35B-A3B-4bit",
+      "name": "HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF",
       "size": "-",
       "description": "",
       "modelscope_url": "",
-      "huggingface_url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit",
+      "huggingface_url": "https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF",
       "source": "huggingface",
-      "updated_at": "2026-12-13T11:03:49.570986"
+      "updated_at": "2026-12-14T11:52:00.901968"
+    },
+    {
+      "name": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901975"
+    },
+    {
+      "name": "yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-v2",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-v2",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901980"
+    },
+    {
+      "name": "HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced-RC1",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced-RC1",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901985"
+    },
+    {
+      "name": "unsloth/Qwen3.5-9B-GGUF",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901989"
+    },
+    {
+      "name": "Qwen/Qwen3.5-0.8B",
+      "size": "-",
+      "description": "",
+      "modelscope_url": "",
+      "huggingface_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B",
+      "source": "huggingface",
+      "updated_at": "2026-12-14T11:52:00.901994"
     }
   ]
 }
