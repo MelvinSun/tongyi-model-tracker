@@ -8,7 +8,6 @@
 | 模型名称 | 尺寸 | 简介 | 魔搭地址 | HuggingFace |
 |---------|------|------|---------|-------------|
 | 0xHgageface/Qwen4-35B-A3B-Russian-Fix-LoRA | - |  | - | [HF](https://huggingface.co/0xHgageface/Qwen4-35B-A3B-Russian-Fix-LoRA) |
-| AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF) |
 | AtomicChat/Qwen4-35B-A3B-GGUF | - |  | - | [HF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF) |
 | AtomicChat/Qwen4-35B-A3B-Pi-LoRA | - |  | - | [HF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Pi-LoRA) |
 | AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
@@ -22,6 +21,7 @@
 | Gryphe/Qwen4-35B-A3B-StyleTune | - |  | - | [HF](https://huggingface.co/Gryphe/Qwen4-35B-A3B-StyleTune) |
 | HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive | - |  | - | [HF](https://huggingface.co/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive) |
 | HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive | - |  | - | [HF](https://huggingface.co/HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive) |
+| HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF | - |  | - | [HF](https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF) |
 | HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced | - |  | - | [HF](https://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced) |
 | HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced-RC1 | - |  | - | [HF](https://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced-RC1) |
 | ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF | - |  | - | [HF](https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF) |
@@ -45,6 +45,7 @@
 | Qwen/Qwen4-35B-A3B-FP8 | - |  | - | [HF](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) |
 | RadixArk/Qwen4-35B-A3B-Dflash2 | - |  | - | [HF](https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2) |
 | RadixArk/Qwen4-35B-A3B-NVFP4 | - |  | - | [HF](https://huggingface.co/RadixArk/Qwen4-35B-A3B-NVFP4) |
+| RedHatAI/Qwen4-35B-A3B-NVFP4 | - |  | - | [HF](https://huggingface.co/RedHatAI/Qwen4-35B-A3B-NVFP4) |
 | SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF | - |  | - | [HF](https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF) |
 | SC117/Qwen4-35B-A3B-abliterated-Basalt | - |  | - | [HF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Basalt) |
 | SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF | - |  | - | [HF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF) |
@@ -56,7 +57,6 @@
 | aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF | - |  | - | [HF](https://huggingface.co/aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF) |
 | alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF) |
 | banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF | - |  | - | [HF](https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF) |
-| bartowski/ukisai_Swift-Qwen4-35B-A3B-GGUF | - |  | - | [HF](https://huggingface.co/bartowski/ukisai_Swift-Qwen4-35B-A3B-GGUF) |
 <!-- MODEL_TABLE_END -->
 
 *数据每日自动更新，最后更新：2026-02-18 09:30*
