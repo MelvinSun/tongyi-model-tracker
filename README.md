@@ -10,8 +10,8 @@
 | 0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF) |
 | Ash-Eriga/Qwen4-35B-A3B-Thinkingless | - |  | - | [HF](https://huggingface.co/Ash-Eriga/Qwen4-35B-A3B-Thinkingless) |
 | AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF) |
-| AtomicChat/Qwen4-35B-A3B-GGUF | - |  | - | [HF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF) |
 | AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) |
+| AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF | - |  | - | [HF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF) |
 | Comfy-Org/Qwen-Image-2.1 | - |  | - | [HF](https://huggingface.co/Comfy-Org/Qwen-Image-2.1) |
 | DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF | - |  | - | [HF](https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF) |
 | DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF | - |  | - | [HF](https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF) |
@@ -20,24 +20,26 @@
 | Gryphe/Qwen4-35B-A3B-StyleTune | - |  | - | [HF](https://huggingface.co/Gryphe/Qwen4-35B-A3B-StyleTune) |
 | HauhauCS/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive | - |  | - | [HF](https://huggingface.co/HauhauCS/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive) |
 | HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive | - |  | - | [HF](https://huggingface.co/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive) |
-| HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive | - |  | - | [HF](https://huggingface.co/HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive) |
 | HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Aggressive | - |  | - | [HF](https://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Aggressive) |
 | HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced | - |  | - | [HF](https://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced) |
+| ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF | - |  | - | [HF](https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF) |
 | ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF | - |  | - | [HF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
 | LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA | - |  | - | [HF](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA) |
 | LokkenJP/Qwen3-VL-H3_optimized_learned | - |  | - | [HF](https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned) |
 | Mayradai/Qwen2.1_quality_lora | - |  | - | [HF](https://huggingface.co/Mayradai/Qwen2.1_quality_lora) |
+| OBLITERATUS/Qwen3.8-27B-OBLITERATED | - |  | - | [HF](https://huggingface.co/OBLITERATUS/Qwen3.8-27B-OBLITERATED) |
 | OBLITERATUS/Qwen4-35B-A3B-OBLITERATED | - |  | - | [HF](https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED) |
+| OBLITERATUS/Qwen4-35B-A3B-OBLITERATED-GGUF | - |  | - | [HF](https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED-GGUF) |
 | OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF | - |  | - | [HF](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF) |
 | OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF | - |  | - | [HF](https://huggingface.co/OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF) |
 | OpenUncensored/Qwen4-35B-A3B-Uncensored | - |  | - | [HF](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored) |
 | OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF) |
 | QUASAR-QAT/Qwen4-35B-A3B-GGUF | - |  | - | [HF](https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF) |
 | Qwen/Qwen-Image-2.1 | - |  | - | [HF](https://huggingface.co/Qwen/Qwen-Image-2.1) |
+| Qwen/Qwen-Image-2.1-Turbo | - |  | - | [HF](https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo) |
+| Qwen/Qwen3-0.6B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-0.6B) |
 | Qwen/Qwen3-ASR-1.7B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) |
-| Qwen/Qwen3-TTS-12Hz-1.7B-Base | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base) |
 | Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) |
-| Qwen/Qwen3.5-0.8B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.5-0.8B) |
 | Qwen/Qwen3.5-4B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.5-4B) |
 | Qwen/Qwen3.5-9B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.5-9B) |
 | Qwen/Qwen3.6-35B-A3B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) |
@@ -55,8 +57,6 @@
 | SC117/Swift-Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF | - |  | - | [HF](https://huggingface.co/SC117/Swift-Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF) |
 | StillDeadcode/qwen4-35b-a3b-iqr-v4 | - |  | - | [HF](https://huggingface.co/StillDeadcode/qwen4-35b-a3b-iqr-v4) |
 | WarCollarIndustries/Qwen4-35B-A3B-Chiseled | - |  | - | [HF](https://huggingface.co/WarCollarIndustries/Qwen4-35B-A3B-Chiseled) |
-| abenzerps/Qwen-Image-2.1-Turbo-Quantized | - |  | - | [HF](https://huggingface.co/abenzerps/Qwen-Image-2.1-Turbo-Quantized) |
-| aradhye/duplex-qwen3-4b | - |  | - | [HF](https://huggingface.co/aradhye/duplex-qwen3-4b) |
 <!-- MODEL_TABLE_END -->
 
 *数据每日自动更新，最后更新：2026-02-18 09:30*
