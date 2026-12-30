@@ -22,7 +22,7 @@
 | ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF | - |  | - | [HF](https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF) |
 | ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF | - |  | - | [HF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
 | InfronAI/Qwen4-35B-A3B-Cyber | - |  | - | [HF](https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber) |
-| OBLITERATUS/Qwen3.8-27B-OBLITERATED | - |  | - | [HF](https://huggingface.co/OBLITERATUS/Qwen3.8-27B-OBLITERATED) |
+| LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA | - |  | - | [HF](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA) |
 | OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF | - |  | - | [HF](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF) |
 | OpenUncensored/Qwen4-35B-A3B-Uncensored | - |  | - | [HF](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored) |
 | OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF | - |  | - | [HF](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF) |
@@ -34,10 +34,8 @@
 | Qwen/Qwen3-8B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-8B) |
 | Qwen/Qwen3-ASR-1.7B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) |
 | Qwen/Qwen3-Coder-Next | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-Coder-Next) |
-| Qwen/Qwen3-Omni-30B-A3B-Instruct | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct) |
 | Qwen/Qwen3-TTS-12Hz-1.7B-Base | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base) |
 | Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) |
-| Qwen/Qwen3.5-0.8B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.5-0.8B) |
 | Qwen/Qwen3.5-4B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.5-4B) |
 | Qwen/Qwen3.5-9B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.5-9B) |
 | Qwen/Qwen3.6-35B-A3B | - |  | - | [HF](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) |
@@ -57,6 +55,8 @@
 | chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized | - |  | - | [HF](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized) |
 | davidondrej/Qwen4-35B-A3B-Cloudroom-GGUF | - |  | - | [HF](https://huggingface.co/davidondrej/Qwen4-35B-A3B-Cloudroom-GGUF) |
 | dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF | - |  | - | [HF](https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF) |
+| florian862-art/Qwen4-35B-A3B-STQ-Basalt | - |  | - | [HF](https://huggingface.co/florian862-art/Qwen4-35B-A3B-STQ-Basalt) |
+| ggml-org/Qwen4-35B-A3B-GGUF | - |  | - | [HF](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF) |
 <!-- MODEL_TABLE_END -->
 
 *数据每日自动更新，最后更新：2026-02-18 09:30*
